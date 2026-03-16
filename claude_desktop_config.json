@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "meltwater": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.meltwater.com/mcp",
+        "--header",
+        "apikey: ${MELTWATER_API_KEY}"
+      ],
+      "env": {
+        "MELTWATER_API_KEY": "<your api key>"
+      }
+    }
+  }
+}
